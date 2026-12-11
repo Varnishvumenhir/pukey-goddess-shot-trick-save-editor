@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://varnishvumenhir.github.io/pukey-goddess-shot-trick-save-editor/sitemap.xml
